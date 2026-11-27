@@ -1,46 +1,48 @@
-<img width=1000vh src="https://capsule-render.vercel.app/api?type=waving&color=ff0000&height=120&section=header"/>
+# Júlio César
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=ff0000&size=35&center=true&vCenter=true&width=1000&lines=HELLO,+MY+NAME+is+Júlio+Cesar;I'm+17+years+old;I+am+from+Brazil;I+study+Web+Development;Be+Welcome!+:%29)](https://git.io/typing-svg)
+**Desenvolvedor de sistemas** em Maceió, AL.
 
-<div align="center" style="display: flex; justify-content: center; gap: 10px;"; >
-  <img style="width: 45%; height: 150px;" src="https://github-readme-stats.vercel.app/api?username=jjulioCsar&show_icons=true&count_private=true&hide_border=true&title_color=ff0000&icon_color=ff0000&text_color=c9d1d9&bg_color=0d1117" alt="Júlio Caesar GitHub Stats" /> 
-  <img style="width: 45%; height: 150px;" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jjulioCsar&layout=compact&hide_border=true&title_color=ff0000&text_color=ff0000&bg_color=0d1117" />
-</div>
+Criei e conduzo o desenvolvimento do **TP System**, o sistema de gestão que roda duas indústrias de embalagens plásticas com mais de 300 funcionários. Qualidade, produção, manutenção, RH, segurança do trabalho, compras, logística, comercial e diretoria trabalham no mesmo lugar, com o ERP da fábrica integrado.
 
-[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=jjulioCsar&bg_color=000000&color=ff4d4d&line=ff3333&point=ff1a1a&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[Portfólio](https://www.portfolio.juliocesar.site/) · [LinkedIn](https://www.linkedin.com/in/juliodevmkt/) · [Instagram](https://www.instagram.com/juliodev.mkt/) · [E-mail](mailto:jc.csar7@gmail.com)
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=jjulioCsar&theme=dracula&row=2&no-bg=true&column=3&margin-w=15&margin-h=15" />
-</p>
+---
 
-<div align="center">  
-  <a href="https://www.instagram.com/j.csar__/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
-  <a href="mailto:jc.csar7@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://br.linkedin.com/in/j%C3%BAlio-c%C3%A9sar-da-costa-silva-480738260" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-</div>
+## TP System
 
-### Main skills:
-![JavaScript](https://img.shields.io/badge/-JavaScript-0D1117?style=for-the-badge&logo=javascript&labelColor=0D1117)&nbsp;
-![React.js](https://img.shields.io/badge/-React.js-0D1117?style=for-the-badge&logo=react&labelColor=0D1117)&nbsp;
-![Node.js](https://img.shields.io/badge/-Node.js-0D1117?style=for-the-badge&logo=node.js&labelColor=0D1117)&nbsp;
-![HTML](https://img.shields.io/badge/-HTML-0D1117?style=for-the-badge&logo=html5&labelColor=0D1117)&nbsp;
-![MySQL](https://img.shields.io/badge/-MySQL-0D1117?style=for-the-badge&logo=mysql&labelColor=0D1117)&nbsp;
+Repositório privado, porque é o sistema em produção das empresas. O que dá para mostrar:
 
-### Tools:
-![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-0D1117?style=for-the-badge&logo=visual-studio-code&logoColor=0D1117)&nbsp;
-![Git](https://img.shields.io/badge/-Git-0D1117?style=for-the-badge&logo=git&labelColor=0D1117)&nbsp;
-![GitHub](https://img.shields.io/badge/-GitHub-0D1117?style=for-the-badge&logo=github&labelColor=0D1117)&nbsp;
-![MySQL Workbench](https://img.shields.io/badge/-MySQL%20Workbench-0D1117?style=for-the-badge&logo=mysql&logoColor=white&labelColor=0D1117)&nbsp;
-![Postman](https://img.shields.io/badge/-Postman-0D1117?style=for-the-badge&logo=postman&logoColor=ff6c37&labelColor=0D1117)&nbsp;
+| | |
+|---|---|
+| **12** setores | **185** telas e **296** rotas de API |
+| **15 mil+** testes automatizados antes de cada publicação | **1.400+** migrações de banco versionadas |
 
-### Studying in this moment:
-![JavaScript](https://img.shields.io/badge/-JavaScript-0D1117?style=for-the-badge&logo=javascript&labelColor=0D1117)&nbsp;
-![Node.js](https://img.shields.io/badge/-Node.js-0D1117?style=for-the-badge&logo=node.js&labelColor=0D1117)&nbsp;
-![MySQL Workbench](https://img.shields.io/badge/-MySQL%20Workbench-0D1117?style=for-the-badge&logo=mysql&logoColor=white&labelColor=0D1117)&nbsp;
+- **Acesso decidido no banco:** Row Level Security por empresa e por alçada. Mesmo chamando a API direto, cada pessoa só lê e grava o que pode.
+- **Dado pessoal protegido:** CPF e PIS cifrados com AES-256-GCM, busca por índice cego, arquivos do RH só por link assinado.
+- **Nada some:** lixeira auditada que guarda o registro inteiro antes de qualquer exclusão, com quem, quando e por quê.
+- **A fábrica não para:** cópia diária num banco reserva separado e modo de emergência.
+- **Integração sem porta aberta:** o ERP envia os dados para a nuvem com chave; a nuvem nunca entra na rede da fábrica.
+- **IA no dia a dia:** um assistente que responde cada setor usando consultas fechadas, leitura automática de documentos e um robô que corrige erros em branch e roda os testes antes de publicar.
 
-<div align="center">
-<br><p align="centre"><b>Visitors Count</b></p>  
-<p align="center"><img align="center" src="https://profile-counter.glitch.me/{jjulioCsar}/count.svg" /></p> 
-<br></div>
+Arquitetura e telas no [portfólio](https://www.portfolio.juliocesar.site/).
 
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=ff0000&height=120&section=footer"/>
+## Outros projetos
+
+- **[MOON ERP](https://mooonerp.vercel.app/)** · modernização de um ERP SaaS em camadas: PDV, estoque, financeiro e emissão fiscal.
+- **[Team Taywan](https://www.teamtaywannascimento.com.br)** · plataforma de assessoria fitness, web e app Android.
+- **Sites:** [Techplast](https://www.techplastembalagens.com.br), [TampPlast](https://www.tampplast.com.br), [Injetech](https://www.injetechbrasil.com.br), [Teo Motos](https://www.teomotos.com.br), [LSR Contabilidade](https://lsrcontabilidade.com.br/), [Recanto Feijoeiro](https://recantofeijoeiro.com.br).
+- **Vídeos em código:** Reels feitos com React e Remotion, com legenda sincronizada a partir da voz transcrita localmente (Whisper).
+
+## Com o que trabalho
+
+**Front-end:** TypeScript, React, Next.js, Tailwind, PWA
+**Back-end e dados:** PostgreSQL, Supabase, Row Level Security, Node.js, APIs REST, PHP, Python
+**IA:** Gemini, assistentes com ferramentas, leitura de documentos, Whisper
+**Qualidade e infra:** Jest, Git, Vercel, Docker, notificações push
+**Mobile e vídeo:** Capacitor (Android), Remotion, FFmpeg
+
+## Formação
+
+Técnico em Desenvolvimento Web, SENAI Alagoas (2022 a 2024) · Tecnólogo em Marketing, Estácio (em andamento)
+
+Os repositórios de 2024 são exercícios do curso técnico e ficam arquivados como registro.
